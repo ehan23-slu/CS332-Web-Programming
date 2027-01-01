@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Promises examples</title>
+    </head>
+    <body>
+        <script type="module">
+            import {wait} from "./js/html-utils.js";
+
+            wait(1000).then( () => {
+                console.log("1 second passed");
+                return wait(0);
+            }).then( () => {
+                console.log("0 seconds passed");
+                return wait(500);
+            }).then( () => {
+                console.log("0.5 seconds passed");
+            });
+
+            console.log("done");
+
+            // what does this code output?
+            // done
+            // 1 second passed
+            // 0 seconds passed
+            // 0.5 seconds passed
+            
+            // how long does this code take to run?
+            // 1s + 0s + 0.5s = ~1.5 seconds to run
+        </script>
+    </body>
+</html>

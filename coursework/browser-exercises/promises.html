@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Promises examples</title>
+    </head>
+    <body>
+        <script type="module"> // purpose of mudoles
+        // 1. deferred until DOM
+        // 2. can use import and export
+        // 3. strict mode is enabled by default
+
+            import {wait} from "./js/html-utils.js";
+
+            wait(1000).then( () => console.log("1s passed"));
+            wait(0).then( () => console.log("0 seconds passed"));
+            wait(500).then( () => console.log("0.5 seconds passed"));
+            console.log("done");
+
+            // what does this code output?
+            // done first then 0 seconds passed then 0.5 seconds passed then 1s passed
+            
+            // how long does this code take to run?
+            // it takes ~1 second to run 
+        </script>
+    </body>
+</html>

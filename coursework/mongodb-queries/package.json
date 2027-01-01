@@ -1,0 +1,14 @@
+{
+  "name": "cs332-mongodb-queries-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "connect": "node mongo_connection.js",
+    "queries": "node zip_queries.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.9.0"
+  }
+}
