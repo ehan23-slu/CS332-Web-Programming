@@ -14,3 +14,12 @@ This section documents selected classroom exercises and practice activities comp
 | API integration | GitHub OAuth and REST API concepts |
 
 Course-provided examples and shared exercises are credited as coursework, not claimed as independent implementations. Code is shared only where appropriate under course and collaborator permissions. Private credentials and restricted source material are excluded.
+
+## Acknowledgments
+
+These examples were developed during in-class coding
+sessions and guided exercises in CS 332: Web Programming,
+taught by Dr. Kevin Angstadt at St. Lawrence University.
+
+They are included to document my learning and technical
+development rather than to represent independent projects.
